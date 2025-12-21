@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,7 +9,8 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -19,6 +21,7 @@
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@9"></script>
 
 </head>
+
 <body class="theme-dark-yellow">
 
     <div class="background"></div>
@@ -31,11 +34,11 @@
             </div>
 
             <div class="app-actions">
-                  <div id="telegram" class="theme-action-icon" title="Join us on Telegram">
+                <div id="telegram" class="theme-action-icon" title="Join us on Telegram">
                     <i class="fab fa-telegram-plane"></i>
                 </div>
-                
-                 <div id="resetDataBtn" class="theme-action-icon" title="Reset All Data & Settings">
+
+                <div id="resetDataBtn" class="theme-action-icon" title="Reset All Data & Settings">
                     <i class="fas fa-sync-alt"></i>
                 </div>
                 <div id="colorPickerBtn" class="theme-action-icon" title="Change Accent Color">
@@ -45,26 +48,27 @@
                     <label class="theme-switch" for="theme-checkbox" title="TOGGLE LIGHT/DARK THEME">
                         <input type="checkbox" id="theme-checkbox" />
                         <div class="slider round">
-                             <span class="sun-icon-slider"><i class="fas fa-sun"></i></span>
-                             <span class="moon-icon-slider"><i class="fas fa-moon"></i></span>
+                            <span class="sun-icon-slider"><i class="fas fa-sun"></i></span>
+                            <span class="moon-icon-slider"><i class="fas fa-moon"></i></span>
                         </div>
                     </label>
-               </div>
-              <div class="menu-container">
+                </div>
+                <div class="menu-container">
                     <div id="menuBtn" class="theme-action-icon" title="More Tools">
                         <i class="fas fa-bars"></i>
                     </div>
                     <div id="menuDropdown" class="menu-dropdown">
                         <ul>
-                <li><a href="https://bbinl.site/cc-gen/" target="_blank">💳 cc generator</a></li>
-                <li><a href="https://bbinl.site/cc-checker-faker/" target="_blank">🔎 cc checker</a></li>
-                <li><a href="https://bbinl.site/b3-checker/" target="_blank">🧠 b3 cc checker</a></li>
-				<li><a href="https://bbinl.site/stripe-checker/" target="_blank">☠ stripe cc checker</a></li>
-                <li><a href="https://bbinl.site/checker-top/" target="_blank">🔎 checker.top</a></li>
-                <li><a href="https://bbinl.site/gen-chk/" target="_blank">🧰 cc gen + check</a></li>
-                <li><a href="https://bbinl.site/fake-address/" target="_blank">⛩ Fake Address</a></li>
-                <li><a href="https://t.me/bro_bin_lagbe" target="_blank">👥 Join Us</a></li>
-                <li><a href="" target="_blank">💎 bBINl all API</a></li>
+                            <li><a href="https://bbinl.site/cc-gen/" target="_blank">💳 cc generator</a></li>
+                            <li><a href="https://bbinl.site/cc-checker-faker/" target="_blank">🔎 cc checker</a></li>
+                            <li><a href="https://bbinl.site/b3-checker/" target="_blank">🧠 b3 cc checker</a></li>
+                            <li><a href="https://bbinl.site/stripe-checker/" target="_blank">☠ stripe cc checker</a>
+                            </li>
+                            <li><a href="https://bbinl.site/checker-top/" target="_blank">🔎 checker.top</a></li>
+                            <li><a href="https://bbinl.site/gen-chk/" target="_blank">🧰 cc gen + check</a></li>
+                            <li><a href="https://bbinl.site/fake-address/" target="_blank">⛩ Fake Address</a></li>
+                            <li><a href="https://t.me/bro_bin_lagbe" target="_blank">👥 Join Us</a></li>
+                            <li><a href="" target="_blank">💎 bBINl all API</a></li>
                         </ul>
                     </div>
                 </div>
@@ -102,12 +106,15 @@
                     </div>
                     <div class="card-body">
                         <div class="form-group">
-                            <label for="bin" class="form-label"><i class="fas fa-id-card"></i> BIN PATTERN (USE ; FOR MULTIPLE)</label>
-                            <textarea rows="1" class="form-input" id="bin" placeholder="E.G., 400010xxxxxx ; 515462"></textarea>
+                            <label for="bin" class="form-label"><i class="fas fa-id-card"></i> BIN PATTERN (USE ; FOR
+                                MULTIPLE)</label>
+                            <textarea rows="1" class="form-input" id="bin"
+                                placeholder="E.G., 400010xxxxxx ; 515462"></textarea>
                         </div>
                         <div class="form-row-flex">
                             <div class="form-group form-group-half">
-                                <label for="gencvv" class="form-label"><i class="fas fa-key"></i> SPECIFIC CVV (OPTIONAL)</label>
+                                <label for="gencvv" class="form-label"><i class="fas fa-key"></i> SPECIFIC CVV
+                                    (OPTIONAL)</label>
                                 <input type="text" class="form-input" id="gencvv" placeholder="LEAVE BLANK FOR RANDOM">
                             </div>
                             <div class="form-group form-group-half">
@@ -117,26 +124,50 @@
                         </div>
                         <div class="form-row-flex">
                             <div class="form-group form-group-half">
-                                <label for="month" class="form-label"><i class="fas fa-calendar-alt"></i> EXPIRY MONTH</label>
+                                <label for="month" class="form-label"><i class="fas fa-calendar-alt"></i> EXPIRY
+                                    MONTH</label>
                                 <select name="month" id="month" class="form-input">
                                     <option value="Random">RANDOM MONTH</option>
-                                    <option value="01">01 - JAN</option> <option value="02">02 - FEB</option> <option value="03">03 - MAR</option>
-                                    <option value="04">04 - APR</option> <option value="05">05 - MAY</option> <option value="06">06 - JUN</option>
-                                    <option value="07">07 - JUL</option> <option value="08">08 - AUG</option> <option value="09">09 - SEP</option>
-                                    <option value="10">10 - OCT</option> <option value="11">11 - NOV</option> <option value="12">12 - DEC</option>
+                                    <option value="01">01 - JAN</option>
+                                    <option value="02">02 - FEB</option>
+                                    <option value="03">03 - MAR</option>
+                                    <option value="04">04 - APR</option>
+                                    <option value="05">05 - MAY</option>
+                                    <option value="06">06 - JUN</option>
+                                    <option value="07">07 - JUL</option>
+                                    <option value="08">08 - AUG</option>
+                                    <option value="09">09 - SEP</option>
+                                    <option value="10">10 - OCT</option>
+                                    <option value="11">11 - NOV</option>
+                                    <option value="12">12 - DEC</option>
                                 </select>
                             </div>
                             <div class="form-group form-group-half">
-                                <label for="year" class="form-label"><i class="fas fa-calendar-day"></i> EXPIRY YEAR</label>
+                                <label for="year" class="form-label"><i class="fas fa-calendar-day"></i> EXPIRY
+                                    YEAR</label>
                                 <select name="year" id="year" class="form-input">
                                     <option value="Random">RANDOM YEAR</option>
-                                    <option value="2025">2025</option> <option value="2026">2026</option> <option value="2027">2027</option>
-                                    <option value="2028">2028</option> <option value="2029">2029</option> <option value="2030">2030</option>
-                                    <option value="2031">2031</option> <option value="2032">2032</option> <option value="2033">2033</option>
-                                    <option value="2034">2034</option> <option value="2035">2035</option> <option value="2036">2036</option>
-                                    <option value="2037">2037</option> <option value="2038">2038</option> <option value="2039">2039</option>
-                                    <option value="2040">2040</option> <option value="2041">2041</option> <option value="2042">2042</option>
-                                    <option value="2043">2043</option> <option value="2044">2044</option> <option value="2045">2045</option>
+                                    <option value="2025">2025</option>
+                                    <option value="2026">2026</option>
+                                    <option value="2027">2027</option>
+                                    <option value="2028">2028</option>
+                                    <option value="2029">2029</option>
+                                    <option value="2030">2030</option>
+                                    <option value="2031">2031</option>
+                                    <option value="2032">2032</option>
+                                    <option value="2033">2033</option>
+                                    <option value="2034">2034</option>
+                                    <option value="2035">2035</option>
+                                    <option value="2036">2036</option>
+                                    <option value="2037">2037</option>
+                                    <option value="2038">2038</option>
+                                    <option value="2039">2039</option>
+                                    <option value="2040">2040</option>
+                                    <option value="2041">2041</option>
+                                    <option value="2042">2042</option>
+                                    <option value="2043">2043</option>
+                                    <option value="2044">2044</option>
+                                    <option value="2045">2045</option>
                                 </select>
                             </div>
                         </div>
@@ -168,43 +199,53 @@
                             <div class="input-group-venex">
                                 <div class="input-group-prepend-venex">
                                     <span class="input-group-text-venex">
-                                        <img id="paymentIcon" src="https://cdn.iconscout.com/icon/free/png-512/free-paypal-logo-icon-download-in-svg-png-gif-file-formats--bitcoin-payment-social-media-pack-logos-icons-5582514.png?f=webp&w=512" alt="GATE ICON">
+                                        <img id="paymentIcon"
+                                            src="https://cdn.iconscout.com/icon/free/png-512/free-paypal-logo-icon-download-in-svg-png-gif-file-formats--bitcoin-payment-social-media-pack-logos-icons-5582514.png?f=webp&w=512"
+                                            alt="GATE ICON">
                                     </span>
                                 </div>
                                 <select name="gate" id="gate" class="form-input">
-                                   <option value="rnd_cc_gateway">RND CC Check Gateway</option>
-                                   <option value="b3_cc_gateway">B3 CC Check Gateway</option>
+                                    <option value="rnd_cc_gateway">RND CC Check Gateway</option>
+                                    <option value="b3_cc_gateway">B3 CC Check Gateway</option>
+                                    <option value="stripe_cc_gateway">Stripe CC Check Gateway</option>
                                 </select>
                             </div>
                         </div>
 
-                        <div id="gate-credits-display" class="gate-credits-display-venex" style="display: none;"></div>
-                        
-                      <div class="form-group" style="display:none;">
-    <label for="checker-speed" class="form-label"><i class="fas fa-tachometer-alt"></i> CHECKER SPEED (THREADS)</label>
-    <select name="checker-speed" id="checker-speed" class="form-input">
-        <option value="1" selected>NORMAL (1 REQUEST AT A TIME)</option>
-    </select>
-</div>
+                        <div id="gate-credits-display" class="gate-credits-display-venex" style="display: none;"> bbinl
+                            cc checker </div>
+
+                        <div class="form-group" style="display:none;">
+                            <label for="checker-speed" class="form-label"><i class="fas fa-tachometer-alt"></i> CHECKER
+                                SPEED (THREADS)</label>
+                            <select name="checker-speed" id="checker-speed" class="form-input">
+                                <option value="1" selected>NORMAL (1 REQUEST AT A TIME)</option>
+                            </select>
+                        </div>
 
                         <div class="form-group">
-                             <label for="input-list" class="form-label"><i class="fas fa-clipboard-list"></i> CARD LIST (FORMAT: CC|MM|YYYY|CVV)</label>
-                             <textarea class="form-input" id="input-list" placeholder="PASTE CARDS HERE - INVALID FORMATS WILL BE CONVERTED" style="height: 120px;"></textarea>
+                            <label for="input-list" class="form-label"><i class="fas fa-clipboard-list"></i> CARD LIST
+                                (FORMAT: CC|MM|YYYY|CVV)</label>
+                            <textarea class="form-input" id="input-list"
+                                placeholder="PASTE CARDS HERE - INVALID FORMATS WILL BE CONVERTED"
+                                style="height: 120px;"></textarea>
                         </div>
-                         <div class="form-group status-display-venex">
-                            <span class="badge-venex badge-neutral-venex" id="checker-status"><i class="fas fa-hourglass-start"></i> WAITING TO START...</span>
-                            <span class="badge-venex badge-info-venex" id="delay-timer-display" style="display: none; margin-top: 5px;"></span>
+                        <div class="form-group status-display-venex">
+                            <span class="badge-venex badge-neutral-venex" id="checker-status"><i
+                                    class="fas fa-hourglass-start"></i> WAITING TO START...</span>
+                            <span class="badge-venex badge-info-venex" id="delay-timer-display"
+                                style="display: none; margin-top: 5px;"></span>
                         </div>
                     </div>
                     <div class="card-footer">
                         <div class="btn-group checker-action-btns">
-                             <button class="btn btn-action" id="btn-start">
+                            <button class="btn btn-action" id="btn-start">
                                 <i class="fas fa-play"></i> <span>START CHECKING</span>
                             </button>
-                             <button class="btn btn-secondary" id="btn-stop" disabled>
+                            <button class="btn btn-secondary" id="btn-stop" disabled>
                                 <i class="fas fa-stop"></i> <span>STOP</span>
                             </button>
-                             <button class="btn btn-danger" id="btn-clean-all">
+                            <button class="btn btn-danger" id="btn-clean-all">
                                 <i class="fas fa-trash-alt"></i> <span>CLEAR ALL RESULTS</span>
                             </button>
                         </div>
@@ -223,10 +264,11 @@
                             <span class="badge badge-warning ml-1 aprovadas">0</span>
                         </div>
                         <div class="btn-group">
-                            <button title="COPY LIST" class="btn btn-sm btn-copy-live"><i class="fas fa-copy"></i> COPY</button>
+                            <button title="COPY LIST" class="btn btn-sm btn-copy-live"><i class="fas fa-copy"></i>
+                                COPY</button>
                         </div>
                     </div>
-                     <p class="result-block-total">TOTAL LIVE: <span class="aprovadas">0</span></p>
+                    <p class="result-block-total">TOTAL LIVE: <span class="aprovadas">0</span></p>
                     <div id="lista_aprovadas" class="result-box-compact">
                     </div>
                 </div>
@@ -239,7 +281,10 @@
                             <span class="badge badge-danger ml-1 reprovadas">0</span>
                         </div>
                         <div class="btn-group">
-                            <button title="CLEAR LIST" class="btn btn-sm btn-trash"><i class="fas fa-trash"></i> CLEAR</button>
+                            <button title="COPY LIST" class="btn btn-sm btn-copy-dead"><i class="fas fa-copy"></i>
+                                COPY</button>
+                            <button title="CLEAR LIST" class="btn btn-sm btn-trash"><i class="fas fa-trash"></i>
+                                CLEAR</button>
                         </div>
                     </div>
                     <p class="result-block-total">TOTAL DEAD: <span class="reprovadas">0</span></p>
@@ -255,7 +300,8 @@
                             <span class="badge badge-info ml-1 unknown">0</span>
                         </div>
                         <div class="btn-group">
-                            <button title="COPY LIST" class="btn btn-sm btn-copy-unknown"><i class="fas fa-copy"></i> COPY</button>
+                            <button title="COPY LIST" class="btn btn-sm btn-copy-unknown"><i class="fas fa-copy"></i>
+                                COPY</button>
                         </div>
                     </div>
                     <p class="result-block-total">TOTAL UNKNOWN: <span class="unknown">0</span></p>
@@ -268,7 +314,11 @@
 
         <footer class="app-footer">
             <div class="footer-spotify-player">
-                <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/4iuxK7RFrLj2vcuTdz7h5u?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                <iframe data-testid="embed-iframe" style="border-radius:12px"
+                    src="https://open.spotify.com/embed/playlist/4iuxK7RFrLj2vcuTdz7h5u?utm_source=generator"
+                    width="100%" height="352" frameBorder="0" allowfullscreen=""
+                    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                    loading="lazy"></iframe>
             </div>
             <p>Modified By <a href="https://t.me/no_coder_pro">Mahir Labib</a><i class="fas fa-code heart-icon"></i></p>
             <p>UI Concept & Base: Wiz Venex & Pladix Oficial</p>
@@ -276,7 +326,8 @@
 
     </div>
 
-    <input type="color" id="hiddenColorPicker" style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); border: 0; left: -10px; top: -10px;">
+    <input type="color" id="hiddenColorPicker"
+        style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); border: 0; left: -10px; top: -10px;">
 
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
@@ -284,15 +335,16 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/js/toastr.min.js"></script>
     <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
     <script>
-	if (window.innerWidth >= 768) {
-  // এই শর্তটি নিশ্চিত করে যে স্ক্রিন সাইজ 768px বা তার বেশি হলেই কোডটি চলবে।
-  var adScript = document.createElement('script');
-  adScript.type = 'text/javascript';
-  adScript.src = '//pl27372759.profitableratecpm.com/fb/4f/37/fb4f377c61117088ab923c6d535b8371.js';
+        if (window.innerWidth >= 768) {
+            // এই শর্তটি নিশ্চিত করে যে স্ক্রিন সাইজ 768px বা তার বেশি হলেই কোডটি চলবে।
+            var adScript = document.createElement('script');
+            adScript.type = 'text/javascript';
+            adScript.src = '//pl27372759.profitableratecpm.com/fb/4f/37/fb4f377c61117088ab923c6d535b8371.js';
 
-  document.body.appendChild(adScript);
-}
-</script>
+            document.body.appendChild(adScript);
+        }
+    </script>
     <script src="script.js"></script>
 </body>
+
 </html>
